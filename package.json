@@ -1,0 +1,56 @@
+{
+  "name": "dsh-tsinghua-ui",
+  "version": "1.4.1",
+  "description": "Tsinghua University visual theme for DeepSeek Harness: official Tsinghua purple & ivory palette, four-season artwork, Claude-style serif typography, seasonal ambience, custom backdrop controls, and title-page hero.",
+  "license": "MIT",
+  "author": "YinuoWuTHU",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yinuowuthu/dsh-tsinghua-ui.git"
+  },
+  "homepage": "https://github.com/yinuowuthu/dsh-tsinghua-ui#readme",
+  "bugs": {
+    "url": "https://github.com/yinuowuthu/dsh-tsinghua-ui/issues"
+  },
+  "keywords": [
+    "deepseek-harness",
+    "dsh-plugin",
+    "theme",
+    "tsinghua"
+  ],
+  "type": "module",
+  "main": "index.js",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.png"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.png",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "node tools/build.mjs",
+    "check": "node tools/check-tokens.mjs"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-theme",
+        "@deepseek-ai/dsh-client-ui-sidebar",
+        "@deepseek-ai/dsh-client-ui-conversation"
+      ]
+    }
+  }
+}

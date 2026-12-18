@@ -1,0 +1,9 @@
+# Local research material and scratch files are not part of the released plugin.
+/harvest/
+/_work/
+/node_modules/
+
+# Editor and OS noise.
+*.log
+.DS_Store
+Thumbs.db

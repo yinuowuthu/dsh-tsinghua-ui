@@ -1,0 +1,4 @@
+# dsh-tsinghua-ui bundle patch: mount the theme bundle under its package name.
+- insert:
+    - id: dsh-tsinghua-ui
+      name: dsh-tsinghua-ui
